@@ -1,0 +1,6 @@
+{
+  "name": "K.S Blooming Beauty",
+  "description": "Full-stack luxury cosmetics and beauty e-commerce platform with catalog, cart, wishlist, admin panel, and MongoDB Atlas database connection.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
